@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "endcityfinder",
+  "version": "1.0.0",
+  "name": "End City Finder",
+  "description": "Avisa cuando carga un chunk del End con cofres (End Cities), con sonido, rastro de particulas y menu configurable.",
+  "authors": ["tu_nombre"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.endcityfinder.EndCityFinderClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": ">=26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
